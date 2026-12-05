@@ -1,3 +1,7 @@
+
+
+
+
 # Hafta 3 (Bölüm 2) - 6 LED Kara Şimşek Uygulaması
 
 STM32 Nucleo-F401RE ve breadboard kullanarak 6 adet LED ile simetrik Kara Şimşek animasyonu uygulaması.
