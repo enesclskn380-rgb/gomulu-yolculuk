@@ -1,0 +1,16 @@
+!SESSION 2026-12-05 16:36:07.802 -----------------------------------------------
+eclipse.buildId=Version 2.2.0
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=tr_TR
+Framework arguments:  -keyring /Users/enescaliskan/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/enescaliskan/.eclipse_keyring
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-05 16:36:41.648
+!MESSAGE Log4j2 initialized with config file /Users/enescaliskan/gomulu-yolculuk/hafta3-kara-simsek/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-05 16:36:46.156
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-05 16:37:49.109
+!MESSAGE Indexed 'hafta3-kara-simsek' (21 sources, 145 headers) in 3,42 sec: 12.458 declarations; 45.754 references; 5 unresolved inclusions; 121 syntax errors; 1.056 unresolved names (%1,8)

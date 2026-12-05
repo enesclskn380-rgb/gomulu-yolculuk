@@ -1,0 +1,8 @@
+2026-12-05 16:36:41,942 [INFO] Activator:177 - 
+
+
+2026-12-05 16:36:41,944 [INFO] Activator:178 - !SESSION log4j initialized
+2026-12-05 16:36:44,578 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-12-05 16:36:46,090 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-12-05 16:36:46,099 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use arm architecture
+2026-12-05 16:36:46,100 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Apple Silicon (ARM64)
