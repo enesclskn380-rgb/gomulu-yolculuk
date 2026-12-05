@@ -1,15 +1,15 @@
-# Hafta 3: LED Blink Çalışması (`hafta3-led-blinkk`)
+# Hafta 1: GPIO, LED ve Buton
 
-Bu klasör, **STM32 Nucleo-F401RE** geliştirme kartı ve **STM32CubeIDE** kullanılarak hazırlanan 3. hafta LED blink proje dosyalarını içerir.
+## Ne yaptım?
+Nucleo kartında LD2 LED'ini yaktım, HAL_GPIO_WritePin ile yanıp söndürdüm ve  butonu B1 butonunu okuyup LED'i kontrol ettim.
 
-## 🎯 Amaç
-- GPIO pin yapılandırmasını ve temel LED kontrol mantığını pekiştirmek
-- STM32CubeIDE proje yapısını (`Core/`, `Drivers/`, `.ioc`) düzenli bir klasör altında versiyonlamak
+## Nasıl çalışıyor?
+Butona basınca PC13 pini GND'ye bağlanır, `HAL_GPIO_ReadPin` GPIO_PIN_RESET döndürür. Kod bunu `if` ile kontrol eder ve LD2'yi yakar.
 
-## 🛠️ Kullanılan Donanım ve Araçlar
-- **Kart:** STM32 Nucleo-F401RE
-- **IDE:** STM32CubeIDE
-- **Dil:** C
+## Nerede takıldım?
+fonksiyonların syntaxlarında takıldım.
 
-## 📝 Notlar ve Öğrendiklerim
-- *(Buraya bu projede kullandığın pin bilgisini, register/HAL detaylarını veya takıldığın bir noktayı kendi cümlelerinle ekleyebilirsin.)*
+## Neler öğrendim ?
+pull up - pull down nedir?
+toggle ve readPim nedir?
+led yakmak için hangi fonksiyon kullanılır?
